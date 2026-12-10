@@ -1,0 +1,520 @@
+{
+ "set": "17",
+ "built": "2026-09-17T10:00:00",
+ "cell_mapping": {
+  "note": "fixture \u2014 hex index = row*7+col, row 0 is the front row"
+ },
+ "reps": [
+  {
+   "id": "spot_0001",
+   "stem": "2026-09-06_g3",
+   "round": "3-2",
+   "stage": 3,
+   "level": 6,
+   "gold": 31,
+   "hp": 84,
+   "placement": 3,
+   "played": "Xayah Stargazer",
+   "board": [
+    {
+     "hex": 12,
+     "unitId": "TFT17_Aatrox",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 4,
+     "unitId": "TFT17_Jax",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 5,
+     "unitId": "TFT17_Rhaast",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 8,
+     "unitId": "TFT17_Maokai",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 2,
+     "unitId": "TFT17_TahmKench",
+     "star": 1,
+     "items": [
+      "TFT_Item_DragonsClaw",
+      "TFT_Item_BrambleVest"
+     ]
+    }
+   ],
+   "bench": [
+    {
+     "slot": 0,
+     "unitId": "TFT17_Poppy",
+     "star": 1,
+     "items": []
+    },
+    {
+     "slot": 1,
+     "unitId": "TFT17_Jinx",
+     "star": 1,
+     "items": [
+      "TFT_Item_RecurveBow"
+     ]
+    }
+   ],
+   "item_bench": [
+    "TFT_Item_BFSword",
+    "TFT_Item_ChainVest",
+    "TFT_Item_TearOfTheGoddess"
+   ],
+   "shop": [
+    "TFT17_Nunu",
+    "TFT17_Xayah",
+    null,
+    "TFT17_Gnar",
+    "TFT17_Kaisa"
+   ],
+   "augments": [
+    "Crash Test Dummies",
+    "Going Long"
+   ],
+   "candidates": [
+    {
+     "comp": "Xayah Stargazer",
+     "overlap": 5,
+     "units": [
+      "TFT17_TahmKench",
+      "TFT17_Jax",
+      "TFT17_Rhaast",
+      "TFT17_Maokai",
+      "TFT17_Aatrox"
+     ]
+    },
+    {
+     "comp": "NOVA Vex 9-5",
+     "overlap": 2,
+     "units": [
+      "TFT17_Aatrox",
+      "TFT17_Rhaast"
+     ]
+    },
+    {
+     "comp": "Mountain Stargazer",
+     "overlap": 2,
+     "units": [
+      "TFT17_Jax",
+      "TFT17_Rhaast"
+     ]
+    },
+    {
+     "comp": "AP Shepard 9-5",
+     "overlap": 1,
+     "units": [
+      "TFT17_Rhaast"
+     ]
+    },
+    {
+     "comp": "Dark Star Flex",
+     "overlap": 1,
+     "units": [
+      "TFT17_TahmKench"
+     ]
+    },
+    {
+     "comp": "Dark Star Snipers",
+     "overlap": 1,
+     "units": [
+      "TFT17_Jax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spot_0002",
+   "stem": "2026-09-06_g3",
+   "round": "4-1",
+   "stage": 4,
+   "level": 7,
+   "gold": 52,
+   "hp": 61,
+   "placement": 5,
+   "played": "Dark Star Flex",
+   "board": [
+    {
+     "hex": 1,
+     "unitId": "TFT17_Mordekaiser",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 2,
+     "unitId": "TFT17_IvernMinion",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 0,
+     "unitId": "TFT17_Rhaast",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 5,
+     "unitId": "TFT17_Illaoi",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 4,
+     "unitId": "TFT17_Nunu",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 21,
+     "unitId": "TFT17_Karma",
+     "star": 1,
+     "items": []
+    }
+   ],
+   "bench": [
+    {
+     "slot": 0,
+     "unitId": "TFT17_Chogath",
+     "star": 2,
+     "items": []
+    },
+    {
+     "slot": 1,
+     "unitId": "TFT17_Aatrox",
+     "star": 1,
+     "items": []
+    },
+    {
+     "slot": 2,
+     "unitId": "TFT17_Zoe",
+     "star": 1,
+     "items": []
+    }
+   ],
+   "item_bench": [
+    "TFT_Item_NeedlesslyLargeRod",
+    "TFT_Item_SparringGloves"
+   ],
+   "shop": [
+    "TFT17_Mordekaiser",
+    "TFT17_Diana",
+    "TFT17_Rhaast",
+    "TFT17_Corki",
+    "TFT17_Aurora"
+   ],
+   "augments": [
+    "Good For Something I",
+    "Heroic Grab Bag"
+   ],
+   "candidates": [
+    {
+     "comp": "AP Shepard 9-5",
+     "overlap": 6,
+     "units": [
+      "TFT17_Rhaast",
+      "TFT17_Mordekaiser",
+      "TFT17_IvernMinion",
+      "TFT17_Nunu",
+      "TFT17_Illaoi",
+      "TFT17_Karma"
+     ]
+    },
+    {
+     "comp": "Mountain Stargazer",
+     "overlap": 3,
+     "units": [
+      "TFT17_Mordekaiser",
+      "TFT17_Nunu",
+      "TFT17_Rhaast"
+     ]
+    },
+    {
+     "comp": "Dark Star Flex",
+     "overlap": 3,
+     "units": [
+      "TFT17_Nunu",
+      "TFT17_Mordekaiser",
+      "TFT17_Karma"
+     ]
+    },
+    {
+     "comp": "Dark Star Snipers",
+     "overlap": 3,
+     "units": [
+      "TFT17_Mordekaiser",
+      "TFT17_Nunu",
+      "TFT17_Karma"
+     ]
+    },
+    {
+     "comp": "NOVA Vex 9-5",
+     "overlap": 2,
+     "units": [
+      "TFT17_Rhaast",
+      "TFT17_Nunu"
+     ]
+    },
+    {
+     "comp": "Xayah Stargazer",
+     "overlap": 2,
+     "units": [
+      "TFT17_Nunu",
+      "TFT17_Rhaast"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spot_0003",
+   "stem": "2026-09-07_g1",
+   "round": "2-5",
+   "stage": 2,
+   "level": 5,
+   "gold": 18,
+   "hp": 100,
+   "placement": 2,
+   "played": "Dark Star Snipers",
+   "board": [
+    {
+     "hex": 5,
+     "unitId": "TFT17_Chogath",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 0,
+     "unitId": "TFT17_Mordekaiser",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 6,
+     "unitId": "TFT17_Jax",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 23,
+     "unitId": "TFT17_Kaisa",
+     "star": 1,
+     "items": []
+    }
+   ],
+   "bench": [
+    {
+     "slot": 0,
+     "unitId": "TFT17_Teemo",
+     "star": 2,
+     "items": [
+      "TFT_Item_GuinsoosRageblade"
+     ]
+    }
+   ],
+   "item_bench": [
+    "TFT_Item_GiantsBelt"
+   ],
+   "shop": [
+    "TFT17_Nunu",
+    "TFT17_Lissandra",
+    "TFT17_Talon",
+    null,
+    null
+   ],
+   "augments": [
+    "Little Buddies"
+   ],
+   "candidates": [
+    {
+     "comp": "Dark Star Snipers",
+     "overlap": 4,
+     "units": [
+      "TFT17_Mordekaiser",
+      "TFT17_Chogath",
+      "TFT17_Jax",
+      "TFT17_Kaisa"
+     ]
+    },
+    {
+     "comp": "Dark Star Flex",
+     "overlap": 3,
+     "units": [
+      "TFT17_Chogath",
+      "TFT17_Mordekaiser",
+      "TFT17_Kaisa"
+     ]
+    },
+    {
+     "comp": "Mountain Stargazer",
+     "overlap": 2,
+     "units": [
+      "TFT17_Jax",
+      "TFT17_Mordekaiser"
+     ]
+    },
+    {
+     "comp": "AP Shepard 9-5",
+     "overlap": 1,
+     "units": [
+      "TFT17_Mordekaiser"
+     ]
+    },
+    {
+     "comp": "Xayah Stargazer",
+     "overlap": 1,
+     "units": [
+      "TFT17_Jax"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spot_0004",
+   "stem": "2026-09-07_g1",
+   "round": "4-5",
+   "stage": 4,
+   "level": 8,
+   "gold": 40,
+   "hp": 45,
+   "placement": null,
+   "played": null,
+   "board": [
+    {
+     "hex": 0,
+     "unitId": "TFT17_Aatrox",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 1,
+     "unitId": "TFT17_Akali",
+     "star": 2,
+     "items": []
+    },
+    {
+     "hex": 2,
+     "unitId": "TFT17_Rhaast",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 5,
+     "unitId": "TFT17_Nunu",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 4,
+     "unitId": "TFT17_Shen",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 10,
+     "unitId": "TFT17_Blitzcrank",
+     "star": 1,
+     "items": []
+    },
+    {
+     "hex": 12,
+     "unitId": "TFT17_Fiora",
+     "star": 1,
+     "items": []
+    }
+   ],
+   "bench": [
+    {
+     "slot": 0,
+     "unitId": "TFT17_Bard",
+     "star": 1,
+     "items": []
+    },
+    {
+     "slot": 1,
+     "unitId": "TFT17_Jhin",
+     "star": 1,
+     "items": []
+    }
+   ],
+   "item_bench": [],
+   "shop": [
+    "TFT17_Vex",
+    "TFT17_Sona",
+    "TFT17_Blitzcrank",
+    "TFT17_Karma",
+    "TFT17_Kindred"
+   ],
+   "augments": [
+    "At What Cost",
+    "Lunch Money",
+    "Build a Bud"
+   ],
+   "candidates": [
+    {
+     "comp": "NOVA Vex 9-5",
+     "overlap": 7,
+     "units": [
+      "TFT17_Aatrox",
+      "TFT17_Akali",
+      "TFT17_Rhaast",
+      "TFT17_Shen",
+      "TFT17_Nunu",
+      "TFT17_Blitzcrank",
+      "TFT17_Fiora"
+     ]
+    },
+    {
+     "comp": "AP Shepard 9-5",
+     "overlap": 3,
+     "units": [
+      "TFT17_Rhaast",
+      "TFT17_Blitzcrank",
+      "TFT17_Nunu"
+     ]
+    },
+    {
+     "comp": "Xayah Stargazer",
+     "overlap": 3,
+     "units": [
+      "TFT17_Nunu",
+      "TFT17_Rhaast",
+      "TFT17_Aatrox"
+     ]
+    },
+    {
+     "comp": "Mountain Stargazer",
+     "overlap": 3,
+     "units": [
+      "TFT17_Shen",
+      "TFT17_Nunu",
+      "TFT17_Rhaast"
+     ]
+    },
+    {
+     "comp": "Dark Star Snipers",
+     "overlap": 2,
+     "units": [
+      "TFT17_Nunu",
+      "TFT17_Shen"
+     ]
+    },
+    {
+     "comp": "Dark Star Flex",
+     "overlap": 1,
+     "units": [
+      "TFT17_Nunu"
+     ]
+    }
+   ]
+  }
+ ]
+}
